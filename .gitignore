@@ -36,6 +36,13 @@ yarn-error.log*
 # vercel
 .vercel
 
+# large media hosted externally (upload to CDN/OSS)
+/public/videos/3d-manju.mp4
+/public/videos/sample-fangzhen-1.mp4
+/public/videos/sample-fangzhen-2.mp4
+/public/videos/sample-jieshuo-1.mp4
+/public/videos/sample-jieshuo-3.mp4
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
